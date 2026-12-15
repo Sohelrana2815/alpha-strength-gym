@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fitzone | Gym &amp; Fitness Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:ital,wght@0,600;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER (mobile menu = CSS-only checkbox) -->
+    <header class="header">
+      <div class="container header__inner">
+        <a href="#home" class="logo">Alpha Strength<span>Gym</span></a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="burger" aria-label="Open menu"
+          ><span></span><span></span><span></span
+        ></label>
+
+        <nav class="nav">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#trainers">Trainers</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#contact">Contact</a>
+          <a href="#pricing" class="btn nav__cta">Join Now</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <img class="hero__bg" src="images/hero.webp" alt="" />
+      <div class="container hero__content">
+        <span class="tag">Welcome to Fitzone</span>
+        <h1>The Best <br /><em>Fitness Studio</em> <br />In Town</h1>
+        <p>
+          Modern equipment, certified trainers and classes for every level. Your
+          first session is on us.
+        </p>
+        <a href="#pricing" class="btn">Make Appointment</a>
+      </div>
+      <span class="hero__year">2K27</span>
+      <div class="hero__edge"></div>
+    </section>
+
+    <!-- QUICK CARDS -->
+    <section class="quick">
+      <div class="container quick__grid">
+        <article class="quick__card">
+          <span class="icon">&#9889;</span>
+          <h3>Achieve Your Goals</h3>
+          <p>
+            A clear plan, regular check-ins and coaches who keep you on track.
+          </p>
+          <a href="#services" class="btn btn--sm">View Classes</a>
+        </article>
+        <article class="quick__card">
+          <span class="icon">&#127942;</span>
+          <h3>Certified Trainers</h3>
+          <p>
+            Every coach is qualified, experienced and focused on safe progress.
+          </p>
+          <a href="#trainers" class="btn btn--sm">Meet Trainers</a>
+        </article>
+        <article class="quick__card quick__card--dark">
+          <span class="icon">&#9790;</span>
+          <h3>Train Day and Night</h3>
+          <p>
+            Open early and late, so training fits around your work and life.
+          </p>
+          <a href="#contact" class="btn btn--sm">See Timings</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__imgs">
+          <img
+            src="images/about_1.jpeg"
+            alt="Gym training"
+            class="about__main"
+          />
+          <img
+            src="images/about_2.webp"
+            alt="Gym equipment"
+            class="about__small"
+          />
+        </div>
+        <div>
+          <span class="label">About us</span>
+          <h2>Unlock Your Full Potential, Achieve Your Goals.</h2>
+          <p>
+            Welcome to Fitzone, your destination for building strength,
+            confidence and healthy habits. We keep things simple: good
+            equipment, honest coaching and a friendly space where everyone
+            belongs.
+          </p>
+          <ul class="ticks">
+            <li>Beginner to advanced programs</li>
+            <li>Clean, spacious training floor</li>
+            <li>Personal plans that fit your schedule</li>
+          </ul>
+          <div class="about__cta">
+            <a href="#pricing" class="btn">Make Appointment</a>
+            <div class="call">
+              <small>Need help?</small><strong>(258) 2569 2582</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES (dark, torn edges) -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="heading heading--light">
+          <span class="label">What we offer</span>
+          <h2>Services We Provide</h2>
+        </div>
+        <div class="services__grid">
+          <article class="service">
+            <span class="icon">&#127947;</span>
+            <h3>Body Building</h3>
+            <p>Heavy lifting programs to build size and strength safely.</p>
+          </article>
+          <article class="service">
+            <span class="icon">&#128682;</span>
+            <h3>Gym Fitness Class</h3>
+            <p>
+              High energy group sessions that are fun and keep you motivated.
+            </p>
+          </article>
+          <article class="service">
+            <span class="icon">&#128170;</span>
+            <h3>Power Lifting</h3>
+            <p>Technique coaching for squat, bench and deadlift.</p>
+          </article>
+          <article class="service">
+            <span class="icon">&#10084;</span>
+            <h3>Cardio Training</h3>
+            <p>Build stamina and burn fat with guided cardio plans.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div><strong>4.8K</strong><span>Jobs Completed</span></div>
+        <div><strong>325</strong><span>Media Activities</span></div>
+        <div><strong>598</strong><span>Skilled Experts</span></div>
+        <div><strong>36K</strong><span>Happy Clients</span></div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section class="section" id="trainers">
+      <div class="container">
+        <div class="heading">
+          <span class="label">Our trainers</span>
+          <h2>Meet Our Amazing Team</h2>
+        </div>
+        <div class="trainers__grid">
+          <article class="trainer">
+            <div class="trainer__img">
+              <img src="images/trainer-1.webp" alt="Trainer" />
+            </div>
+            <h3>George Thomas</h3>
+            <p>CEO / Founder</p>
+          </article>
+          <article class="trainer">
+            <div class="trainer__img">
+              <img src="images/trainer-2.webp" alt="Trainer" />
+            </div>
+            <h3>Mike Johnson</h3>
+            <p>Strength Coach</p>
+          </article>
+          <article class="trainer">
+            <div class="trainer__img">
+              <img src="images/trainer-3.jpeg" alt="Trainer" />
+            </div>
+            <h3>Amelia Harper</h3>
+            <p>Yoga &amp; Cardio</p>
+          </article>
+          <article class="trainer">
+            <div class="trainer__img">
+              <img src="images/trainer-4.jpeg" alt="Trainer" />
+            </div>
+            <h3>Oliver Samuel</h3>
+            <p>Personal Trainer</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US (accordion with <details>, no JavaScript) -->
+    <section class="section why">
+      <div class="container why__grid">
+        <div>
+          <span class="label">Why choose us</span>
+          <h2>Questions? We Have Answers.</h2>
+          <div class="faq">
+            <details open>
+              <summary>What are your gym's operating hours?</summary>
+              <p>
+                We are open early morning until late night, every day of the
+                week.
+              </p>
+            </details>
+            <details>
+              <summary>Do you provide personal training?</summary>
+              <p>
+                Yes. Book a one-to-one session with any of our certified
+                trainers.
+              </p>
+            </details>
+            <details>
+              <summary>What amenities do you offer?</summary>
+              <p>
+                Lockers, showers, free parking, a smoothie bar and a stretch
+                zone.
+              </p>
+            </details>
+          </div>
+        </div>
+        <div class="why__img">
+          <img src="images/goal.webp" alt="Gym" />
+          <div class="badge">
+            <strong>25+</strong><span>Years experience</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="heading">
+          <span class="label">Pricing plan</span>
+          <h2>Our Pricing Plan</h2>
+        </div>
+        <div class="pricing__grid">
+          <article class="plan">
+            <h3>Basic</h3>
+            <p class="price"><sup>$</sup>19<small>/month</small></p>
+            <ul>
+              <li>12 trainings</li>
+              <li>Free shower &amp; lockers</li>
+              <li>Free parking</li>
+            </ul>
+            <a href="#contact" class="btn btn--sm">Choose Plan</a>
+          </article>
+          <article class="plan plan--featured">
+            <h3>Standard</h3>
+            <p class="price"><sup>$</sup>39<small>/month</small></p>
+            <ul>
+              <li>24 trainings</li>
+              <li>Personal yoga mat</li>
+              <li>Free shower &amp; lockers</li>
+              <li>Free parking</li>
+            </ul>
+            <a href="#contact" class="btn btn--sm">Choose Plan</a>
+          </article>
+          <article class="plan">
+            <h3>Ultimate</h3>
+            <p class="price"><sup>$</sup>69<small>/month</small></p>
+            <ul>
+              <li>Unlimited trainings</li>
+              <li>2 personal sessions</li>
+              <li>Free shower &amp; lockers</li>
+              <li>Free parking</li>
+            </ul>
+            <a href="#contact" class="btn btn--sm">Choose Plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section reviews" id="testimonials">
+      <div class="container">
+        <div class="heading heading--light">
+          <span class="label">Testimonials</span>
+          <h2>What Our Members Say</h2>
+        </div>
+        <div class="reviews__grid">
+          <article class="review">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>
+              "I've been a member for over a year and it has been a game-changer
+              for my fitness journey. The trainers are supportive and the
+              equipment is always clean."
+            </p>
+            <div class="review__who">
+              <i>W</i>
+              <div>
+                <strong>William Henry</strong><small>Member since 2024</small>
+              </div>
+            </div>
+          </article>
+          <article class="review">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>
+              "Friendly coaches and a clean, spacious gym. The personal plan
+              helped me lose weight without feeling lost."
+            </p>
+            <div class="review__who">
+              <i>S</i>
+              <div>
+                <strong>Sarah Collins</strong><small>Member since 2023</small>
+              </div>
+            </div>
+          </article>
+          <article class="review">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>
+              "Open early and late, so I can train before work. The group
+              classes are great fun and keep me motivated."
+            </p>
+            <div class="review__who">
+              <i>D</i>
+              <div>
+                <strong>Daniel Reed</strong><small>Member since 2022</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT + MAP -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="heading">
+          <span class="label">Contact us</span>
+          <h2>Start Your Fitness Journey Today</h2>
+        </div>
+        <div class="contact__grid">
+          <div>
+            <ul class="info">
+              <li>
+                <span class="icon">&#128205;</span>
+                <div><strong>Address</strong>Marina Lane, Berlin</div>
+              </li>
+              <li>
+                <span class="icon">&#9742;</span>
+                <div>
+                  <strong>Phone</strong
+                  ><a href="tel:+2582569 2582">(258) 2569 2582</a>
+                </div>
+              </li>
+              <li>
+                <span class="icon">&#9993;</span>
+                <div>
+                  <strong>Email</strong
+                  ><a href="mailto:hello@fitzone.com">hello@fitzone.com</a>
+                </div>
+              </li>
+              <li>
+                <span class="icon">&#9200;</span>
+                <div>
+                  <strong>Open hours</strong>Mon - Sat: 6am - 10pm<br />Sunday:
+                  8am - 6pm
+                </div>
+              </li>
+            </ul>
+            <div class="socials">
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Instagram">ig</a>
+              <a href="#" aria-label="YouTube">yt</a>
+              <a href="#" aria-label="X">x</a>
+            </div>
+          </div>
+          <form
+            class="form"
+            onsubmit="
+              event.preventDefault();
+              this.innerHTML =
+                '<h3 class=full>Thank you! We will contact you soon.</h3>';
+            "
+          >
+            <input required type="text" placeholder="Your name" />
+            <input required type="tel" placeholder="Phone number" />
+            <input class="full" type="email" placeholder="Email address" />
+            <select class="full">
+              <option>Choose a plan</option>
+              <option>Basic</option>
+              <option>Standard</option>
+              <option>Ultimate</option>
+            </select>
+            <textarea
+              class="full"
+              rows="4"
+              placeholder="Your message"
+            ></textarea>
+            <button class="btn full" type="submit">Send Message</button>
+          </form>
+        </div>
+        <div class="map">
+          <iframe
+            title="Gym location map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Marina+Lane+Berlin&output=embed"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a
+          ><a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="YouTube">yt</a
+          ><a href="#" aria-label="X">x</a>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="#about">About us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Open hours</h4>
+          <p>Mon - Sat: 6:00am - 10:00pm<br />Sunday: 8:00am - 6:00pm</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Marina Lane, Berlin<br />hello@fitzone.com<br />(258) 2569 2582</p>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 Fitzone. Demo design.</p>
+    </footer>
+  </body>
+</html>
